@@ -94,7 +94,6 @@ unity-expert-skill/
 
 - [Unity Docs](https://docs.unity3d.com/) - Official Documentation / 官方文档
 - [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) - Skill creation tool / 技能创建工具
-- [My UE5 Skill](https://github.com/akiraxiao/my-ai-skills) - Unreal Engine Expert / UE5 专家技能
 
 ---
 
